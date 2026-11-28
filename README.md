@@ -80,9 +80,6 @@ and export crisp PNGs or SVGs. The PC build is a single self-contained EXE.
 | File | Purpose |
 | --- | --- |
 | `HissatsuTextureMaker_Public.exe` | Standalone PC application |
-| `HissatsuTextureMaker_Public.html` | Same app as a standalone HTML file |
-| `custom_fonts/` | 51 packaged font files |
-| `README.md` | This document |
 | `CHANGELOG_v1.0.0.txt` | Feature summary for this version |
 
 ---
